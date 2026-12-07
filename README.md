@@ -1,6 +1,6 @@
 # Cattle Shipping Capstone — Business Data Analysis
 
-**Video Walkthrough (5 min max):** [Watch on YouTube](YOUR_PUBLIC_YOUTUBE_LINK_HERE)
+**Video Walkthrough (5 min max):** [Watch on YouTube](https://youtu.be/eomumBidEC4)
 
 ---
 
@@ -20,9 +20,9 @@ An end-to-end business data analysis of a real-world cattle shipping dataset (~5
   - Calculated weight lost in transit and true cost per mile
 
 ## Key Findings & Visualizations
-- **Question 1 (Breed Survival):** *[Add your finding and chart takeaway here after running analysis]*
-- **Question 2 (Cost per Mile with Weight Loss):** *[Add your finding and chart takeaway here after running analysis]*
-- **Question 3 (Seasonal Operational Cost):** *[Add your finding and chart takeaway here after running analysis]*
+- **Question 1 (Breed Survival):**
+- **Question 2 (Cost per Mile with Weight Loss):**
+- **Question 3 (Seasonal Operational Cost):**
 
 ## Repository Structure
 - `data/` — Raw and cleaned CSV datasets
@@ -34,3 +34,5 @@ An end-to-end business data analysis of a real-world cattle shipping dataset (~5
 1. Clone this repository:
    ```bash
    git clone [https://github.com/robertos1845/cattle-shipping-capstone.git](https://github.com/robertos1845/cattle-shipping-capstone.git)
+## AI Use Disclosure
+AI tools (Google Gemini) were used to assist with generating the synthetic ~5,000-row dataset, structuring the `pandas`/`matplotlib` data-cleaning and visualization pipeline, and formatting documentation. All business questions, analytical verification, code execution, and the video walkthrough were directed and reviewed by the author.
